@@ -53,7 +53,7 @@ export default function SocialCard({
 
       {/* CTA Pill */}
       <div className="relative z-10 mt-2.5 sm:mt-4 lg:mt-5">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-[#141416] px-4 py-1.5 sm:px-4.5 sm:py-2 text-xs sm:text-sm font-semibold text-white transition-colors duration-200 group-hover:bg-[#E01842]">
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-[#EBECEF] px-4 py-1.5 sm:px-4.5 sm:py-2 text-xs sm:text-sm font-semibold text-[#1E3A5F] transition-colors duration-200 group-hover:bg-[#E2E4E9] group-hover:text-[#0F2942]">
           {ctaLabel}
           <ArrowRight
             aria-hidden="true"
