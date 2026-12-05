@@ -34,7 +34,7 @@ const GEAR_B = buildGearPath(1315, 146, 14, 58, 47, 12);
 
 export default function App() {
   return (
-    <div className="relative min-h-screen w-full overflow-x-hidden bg-[#F1F3F6] flex flex-col justify-start sm:justify-center">
+    <div className="relative min-h-dvh w-full overflow-x-hidden bg-[#F1F3F6] flex flex-col justify-between">
       {/* Top 4px Cobolt light crimson-to-steel accent bar */}
       <div
         aria-hidden="true"
@@ -88,15 +88,29 @@ export default function App() {
         />
       </svg>
 
+      {/* Main single-viewport container */}
+      <main className="relative z-10 mx-auto flex flex-1 w-full max-w-6xl flex-col justify-center px-4 pt-2 pb-2 sm:px-6 sm:pt-4 sm:pb-4 lg:px-8">
+        <Hero />
+
+        <section
+          aria-label="Official Links"
+          className="mx-auto flex w-full max-w-[400px] flex-col items-center gap-2.5 sm:gap-5 min-[481px]:max-w-[800px] min-[481px]:flex-row min-[481px]:flex-wrap min-[481px]:items-stretch min-[481px]:justify-center min-[1025px]:grid min-[1025px]:max-w-6xl min-[1025px]:grid-cols-3 min-[1025px]:gap-7"
+        >
+          {socialLinks.map((item) => (
+            <SocialCard key={item.id} {...item} />
+          ))}
+        </section>
+      </main>
+
       {/* Industrial Fabrication & Commercial Machinery Lineup Footer */}
       <div
         aria-hidden="true"
-        className="pointer-events-none fixed inset-x-0 bottom-0 z-0 overflow-hidden"
+        className="pointer-events-none relative z-0 w-full shrink-0 overflow-hidden"
       >
         <svg
           viewBox="0 0 1440 200"
           preserveAspectRatio="xMidYMax slice"
-          className="block h-28 w-full sm:h-36 lg:h-44"
+          className="block h-22 w-full sm:h-34 lg:h-40"
         >
           {/* Left precision gear */}
           <g>
@@ -188,20 +202,6 @@ export default function App() {
           <rect x="0" y="190" width="1440" height="2" fill="#FF1F4B" fillOpacity="0.45" />
         </svg>
       </div>
-
-      {/* Main single-viewport container */}
-      <main className="relative z-10 mx-auto w-full max-w-6xl px-4 pt-3 pb-10 sm:px-6 sm:pt-2 sm:pb-14 lg:px-8 lg:pb-16">
-        <Hero />
-
-        <section
-          aria-label="Official Links"
-          className="mx-auto flex w-full max-w-[400px] flex-col items-center gap-4 sm:gap-5 min-[481px]:max-w-[800px] min-[481px]:flex-row min-[481px]:flex-wrap min-[481px]:items-stretch min-[481px]:justify-center min-[1025px]:grid min-[1025px]:max-w-6xl min-[1025px]:grid-cols-3 min-[1025px]:gap-7"
-        >
-          {socialLinks.map((item) => (
-            <SocialCard key={item.id} {...item} />
-          ))}
-        </section>
-      </main>
     </div>
   );
 }
