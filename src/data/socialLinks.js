@@ -6,7 +6,7 @@ export const socialLinks = [
   {
     id: 'google-review',
     tag: 'Review',
-    title: 'Share Your Experience',
+    title: 'Share Your Feedback',
     description:
       'Have you visited Cobolt Machineries? Share your valuable feedback and help others discover us.',
     ctaLabel: 'Write a Review',
